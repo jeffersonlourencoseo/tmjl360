@@ -148,6 +148,11 @@
     <!-- Rodapé -->
     <footer class="footer">
       <p>© <span id="year"></span> Jefferson Lourenço — Todos os direitos reservados.</p>
+      <p>
+        <a href="https://wa.me/5521965483234" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp"></i> WhatsApp: +55 21 96548-3234
+        </a>
+      </p>
     </footer>
 
   </main>
@@ -156,6 +161,12 @@
     // Atualiza o ano automaticamente no rodapé
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="https://wa.me/5521965483234" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="tooltip">Fale conosco no WhatsApp</span>
+  </a>
 
 </body>
 </html>

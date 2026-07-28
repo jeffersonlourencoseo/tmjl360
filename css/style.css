@@ -51,10 +51,11 @@ body {
 }
 
 .avatar {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  object-fit: cover;
+  width: 260px;
+  height: auto;
+  max-height: 260px;
+  border-radius: 24px;
+  object-fit: contain;
   border: 4px solid rgba(255, 255, 255, 0.15);
   box-shadow: var(--shadow);
   margin-bottom: 18px;
@@ -239,6 +240,51 @@ body {
   text-decoration: underline;
 }
 
+/* Botão flutuante do WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  background: #25d366;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  transition: var(--transition);
+  z-index: 1000;
+  animation: fadeInUp 0.8s ease 0.5s both;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 26px rgba(37, 211, 102, 0.55);
+}
+
+.whatsapp-float .tooltip {
+  position: absolute;
+  right: 70px;
+  background: #1f2937;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: var(--transition);
+}
+
+.whatsapp-float:hover .tooltip {
+  opacity: 1;
+  transform: translateX(-4px);
+}
+
 /* Animações */
 @keyframes fadeInDown {
   from {
@@ -269,8 +315,20 @@ body {
   }
 
   .avatar {
-    width: 100px;
-    height: 100px;
+    width: 200px;
+    max-height: 200px;
+  }
+
+  .whatsapp-float {
+    width: 54px;
+    height: 54px;
+    font-size: 1.55rem;
+    bottom: 18px;
+    right: 18px;
+  }
+
+  .whatsapp-float .tooltip {
+    display: none;
   }
 
   .profile h1 {
